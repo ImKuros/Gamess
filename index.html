@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Missão Disponível</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game">
+    <section class="screen">
+      <div class="stars"></div>
+      <div class="moon"></div>
+
+      <div class="top-label">Mini Quest v1.5 — resposta via WhatsApp</div>
+
+      <div class="character-area">
+        <div class="npc">
+          <div class="bubble">!</div>
+          <div class="cap"></div>
+          <div class="npc-head">
+            <div class="beard"></div>
+          </div>
+          <div class="npc-body"></div>
+          <div class="npc-shadow"></div>
+        </div>
+
+        <div class="quest-board">
+          <div class="paper"></div>
+          <div class="board-leg left"></div>
+          <div class="board-leg right"></div>
+        </div>
+      </div>
+
+      <div class="dialog-box">
+        <div class="speaker" id="speaker">Narrador</div>
+        <p id="text"></p>
+        <div class="choices" id="choices"></div>
+
+        <div class="result-card hidden" id="resultCard">
+          <div class="result-title">Resposta gerada:</div>
+          <textarea id="resultMessage" readonly></textarea>
+          <div class="result-actions">
+            <button id="copyButton" type="button">Copiar resposta</button>
+            <a id="whatsappButton" class="link-button" target="_blank" rel="noopener">Enviar resposta no WhatsApp</a>
+          </div>
+          <small>Ao tocar no botão, o WhatsApp abre com a resposta pronta. A aventureira só precisa enviar.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
